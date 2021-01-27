@@ -9,5 +9,6 @@ Welcome to the TeamGroove wiki!
  # Handy links
 
 * [Automate Spotify with Python](https://www.youtube.com/watch?v=7J_qcttfnJA)
+* [Modern Test-Driven Development in Python](https://testdriven.io/blog/modern-tdd/)
 
 
