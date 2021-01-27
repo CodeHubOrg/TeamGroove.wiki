@@ -25,6 +25,7 @@ You have given a 3* rating to ....
 ```
 Following on from a comment:
 > Finally, the commands appear to 'know' who is running them. Is this because there is first a log-in command or are you thinking that information is held in a config file somewhere?
+
 There's no user-story for logging in or configuring settings, so as you rightly observe there's something missing. It is important to walk before running, so I propose the simplest addition I can think of.
 
 ```
