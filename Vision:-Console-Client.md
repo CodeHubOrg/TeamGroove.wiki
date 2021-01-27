@@ -4,19 +4,25 @@ Imagining the console client:
 New team 'Fellowship of the Blues' has been created and is now your default team.
 It has been allocated the unique code 3AF7265001B26521563726500CD, which can 
 be used to invite other people to 'Fellowship of the Blues'.
+
 % teamgroove team list
 You are a member of three teams - keep it rolling!
 [1] Vampire Metal Gurus
 [2] Country Music Hoedowm
 [3] Fellowship of the Blues
+
 % teamgroove team share --email steve@mail.null 
 An invitation has been sent to steve@mail.null to join 'Fellowship of the Blues'
+
 % teamgroove team join --teamid=3AF7265001B26521563726500CD
 Welcome! You have joined team 'Fellowship of the Blues'
+
 % teamgroove track add --ref=http://spotify.com/track/id/981797236 --rate=5
 You have added 5* track ....
+
 % teamgroove track vote --rate=3 --ref=http://spotify.com/track/id/981797236
 You have given a 3* rating to .... 
+
 % teamgroove track list --top=10
 #1 4.5* 	Boogie Chillun
 #2 4.3* 	The Thrill Is Gone
@@ -33,6 +39,7 @@ There's no user-story for logging in or configuring settings, so as you rightly 
 Welcome to teamgroove! You have been assigned the temporary 'nickname' of <67127CD85A>.
 To personalise your nickname try 'teamgroove profile update nickname="XYZ"', where XYZ is replaced
 by your glamorous on-line name (CrazyCacophany, Ringtone1337, etc)
+
 % teamgroove profile update nickname=Steve
 Nice to meet you, Steve.
 ```
