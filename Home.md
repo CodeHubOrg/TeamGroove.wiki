@@ -6,7 +6,7 @@ Welcome to the TeamGroove wiki!
 * [Our project board on Miro](https://miro.com/app/board/o9J_lWgJ4b8=/)
 * [Our Slack channel #python_workshop on CodeHub](https://codehubbs.slack.com/archives/CKS8KR24X)
 
-* [Imagining the Console Client]()
+* [Imagining the Console Client](Vision:-Console-Client)
 
  # Handy links
 
