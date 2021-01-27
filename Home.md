@@ -6,4 +6,8 @@ Welcome to the TeamGroove wiki!
 * [Our project board on Miro](https://miro.com/app/board/o9J_lWgJ4b8=/)
 * [Our Slack channel #python_workshop on CodeHub](https://codehubbs.slack.com/archives/CKS8KR24X)
 
+ # Handy links
+
+* [Automate Spotify with Python](https://www.youtube.com/watch?v=7J_qcttfnJA)
+
 
