@@ -45,20 +45,27 @@ Welcome to TeamGroove! Before you can use TeamGroove properly, you need to creat
 account with our servers. This account is only used to retain your playlists and we do not hold
 any personal data. We regularly compile the top 100 tracks and other seasonal playlists from all
 the fully anonymized playlist data, which we monetize to provide this free service.
+
 I am OK with that [y/N] ....y
 Password: *********** 
 [Very Strong, woooh, you've been working out]
+
 You have been registered and your private anonymous ID has been saved to ~/.config/teamgroove.json
 Optionally you can provide your email address. We only use this to implement password recovery.
+
 I would like to share my email address in case I forget my password [y/N] .... n
 No problem.
+
 Thank you so much for joining our little community of +1,000,000 and growing! Do visit our 
 forum to find out what is happening at:
 https://whatsup.teamgroove.org/
+
 At the moment you do not have an online 'nickname', which is how you will appear to your 
 teammates, and is used to tally your votes. Would you like to set one now?
+
 I am ready to set my nickname [y/N] .... y
 Nickname: WildBillHiccups
+
 Done, WildBillHiccups. This has been stored in ~/.config/teamgroove.json
 That's everything for now. We hope you enjoy TeamGroove! Goodbye.
 ```
