@@ -8,7 +8,7 @@ be used to invite other people to 'Fellowship of the Blues'.
 % teamgroove team list
 You are a member of three teams - keep it rolling!
 [1] Vampire Metal Gurus
-[2] Country Music Hoedowm
+[2] Country Music Hoedown
 [3] Fellowship of the Blues
 
 % teamgroove team share --email steve@mail.null 
