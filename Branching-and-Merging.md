@@ -1,6 +1,6 @@
 # Branch on Feature
 
-There are several ways to make git work for you. This wiki page describes a simple workflow called branch-on-feature, which we propose using for TeamGroove. It is a core technique that can be used on its own or even as part of a bigger, more elaborate workflow such as [gitflow](https://nvie.com/posts/a-successful-git-branching-model/). 
+There are several ways to use git. On this wiki page we describe a simple workflow called branch-on-feature, which we propose using for TeamGroove. It is a basic technique that can be used on its own or even as part of a bigger, more elaborate workflow such as [gitflow](https://nvie.com/posts/a-successful-git-branching-model/). 
 
 The key idea is that we have a long-lived integration branch, which might be called something like `develop`, that will include all team members' contributions. Each time a team member wants to make a contribution, they go through this mini-workflow:
 
