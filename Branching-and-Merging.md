@@ -4,10 +4,10 @@ There are several ways to make git work for you. This wiki page describes a simp
 
 The key idea is that we have a long-lived integration branch, which might be called something like `develop`, that will include all team members' contributions. Each time a team member wants to make a contribution, they go through this mini-workflow:
 
- 1. BRANCH: They branch from `develop` to create a new branch - called a feature-branch. 
- 2. CHANGE: Then they make the changes they need to in the feature-branch.
- 3. REVIEW: The changes are then reviewed by some other team members - usually via a so-called pull request. This might trigger off several rounds of bug fixes.
- 4. MERGE: Once the team is happy, the feature-branch is merged into the `develop` branch - usually by 'completing' the pull request in a web browser.
+ 1. **BRANCH**: They branch from `develop` to create a new branch - called a feature-branch. 
+ 2. **CHANGE**: Then they make the changes they need to in the feature-branch.
+ 3. **REVIEW**: The changes are then reviewed by some other team members - usually via a so-called pull request. This might trigger off several rounds of bug fixes.
+ 4. **MERGE**: Once the team is happy, the feature-branch is merged into the `develop` branch - usually by 'completing' the pull request in a web browser.
 
 -------------------
 GOT HERE - TO BE CONTINUED
