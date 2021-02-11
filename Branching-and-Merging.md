@@ -1,13 +1,15 @@
-# Branch on Feature
+# Branch-on-Feature
 
 This page describes a simple workflow called branch-on-feature, which we will be using for TeamGroove. It is a basic technique that can be used on its own or even as part of a bigger, more elaborate workflow such as [gitflow](https://nvie.com/posts/a-successful-git-branching-model/). 
 
-The key idea is that we have a long-lived integration branch, which might be called something like `develop`. And all the contributions that team members make are made onto that central branch, so the project history can be seen as a series of changes on this branch.
+The key idea is that we have a long-lived integration branch, which might be called something like `develop`. The team members iteratively implement user stories onto that central branch, so the project history can be seen as a series of changes on this branch. And in this approach, each user story gets implemented in its own short-lived branch like this:
 
- 1. **BRANCH**: They branch from `develop` to create a new branch - called a feature-branch. 
- 2. **CHANGE**: Then they make the changes they need to in the feature-branch.
- 3. **REVIEW**: The changes are then reviewed by some other team members - usually via a so-called pull request. This might trigger off several rounds of bug fixes.
- 4. **MERGE**: Once the team is happy, the feature-branch is merged into the `develop` branch - usually by 'completing' the pull request in a web browser.
+ 1. **SELECT**: The developer picks a feature or user story to implement.
+ 2. **BRANCH**: They branch from `develop` to create a new branch - called a feature-branch. 
+ 3. **IMPLEMENT**: Then they make the changes they need to in the feature-branch to implement the user-story.
+ 4. **REVIEW**: The changes are then reviewed and tested by some other team members - usually via a so-called pull request. This might trigger off several rounds of bug fixes.
+ 5. **MERGE**: Once the team is happy, the feature-branch is merged into the `develop` branch - usually by 'completing' the pull request in a web browser. The feature-branch is usually discarded at this point.
+ 6. **DONE**: And when the feature has made it onto the integration branch, the user story is done.
 
 -------------------
 GOT HERE - TO BE CONTINUED
