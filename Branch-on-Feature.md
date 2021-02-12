@@ -43,12 +43,21 @@ git merge main
 
 By the way, I highly recommend using one of the excellent git GUI clients rather than the command line by the way. And I particularly recommend [SmartGit](https://www.syntevo.com/smartgit/), although for open source projects on GitHub, [GitKraken](https://www.gitkraken.com/) is free and also very good.
 
+Having got here we want to set up a pull-request. To do that we have to push `v0.1/123_new_drop_downs` to GitHub, so that GitHub can see it. Until this point it is quite likely that the `v0.1/123_new_drop_downs` only lives on our computer, so you may get prompted by git for permission to set up the branch centrally.
 
+```bash
+git checkout v0.1/123_new_drop_downs
+git push
+```
+
+Now you can jump onto [the pull-request page](https://github.com/CodeHubOrg/TeamGroove/pulls) and create a new pull request from `v0.1/123_new_drop_downs` to `main`. When you do this you can assign people to review, which will give them a nudge to say that you are asking for their help. Once they agree that everything looks OK, you can complete the pull request.
+
+When you complete the pull-request it is quite normal to perform a "squash commit", rolling up all the commits into a single change, which keeps the central history nice and readable. It is also normal to tick the box that says to delete the feature-branch. You don't want all these feature-branches hanging around clogging up the system and this is a good point to get rid of them.
 
 
 ### Merge Locally and Push to the Integration Branch
 
-In the case when you do the merge on your local machine, the trick is to ensure that your integration branch is up to date. If you do not, then your local copy of the integration branch may lag the central integration branch and, when you try pushing your local `develop` you get a complaint. Keeping your develop branch up to date with the central develop is not that hard. Here's a typical routine:
+In the case when you do the merge on your local machine, the trick is to ensure that your integration branch is up to date. If you do not, then your local copy of the integration branch may lag the central integration branch and, when you try pushing your local `develop` you get a complaint. Luckily, keeping your `develop` branch up to date with the central `develop` is not that hard. Here's a typical routine:
 
     - A team member checkouts (switches to) the integration branch `develop`
     - Then they pull from the `develop` branch to bring the local copy up to date 
@@ -57,15 +66,15 @@ In the case when you do the merge on your local machine, the trick is to ensure 
     - They fix up any merge conflicts, again
     - Push the result back to git
 
-----------------------
-GOT HERE
------------------------------
+At the command line this looks like:
 
- 5. They then complete the pull-request, usually by clicking a button on a web page, which will perform the merge on the central server. 
- 6. Finally they switch to the `develop` branch and bring their local version up to date with a fast-forward.
+```bash
+git checkout develop
+git pull
+# Fix up any conflicts
+git merge v0.1/123_new_drop_downs
+# Fix up any conflicts
+git push
+```
 
-
-
-
-
-
+After this, team mates will need to update their local repos by pulling `develop` from GitHub.
