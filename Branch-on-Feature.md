@@ -32,6 +32,9 @@ In the case when you do the merge on your local machine, the trick is to ensure 
     - They fix up any merge conflicts, again
     - Push the result back to git
 
+----------------------
+GOT HERE
+-----------------------------
 
  5. They then complete the pull-request, usually by clicking a button on a web page, which will perform the merge on the central server. 
  6. Finally they switch to the `develop` branch and bring their local version up to date with a fast-forward.
