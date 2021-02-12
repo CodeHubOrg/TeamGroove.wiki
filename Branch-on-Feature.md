@@ -21,7 +21,32 @@ Merge conflicts can be quite complicated and time-consuming to fix. Part of good
 
 ## Merge Back into the integration branch
 
-Feature-branches make working independently a breeze. But sooner or later you have to bring the contents of the feature-branch into the integration branch. There are two common ways to do this. [1] You can do the merge locally on your machine and then push `develop` to the central repo. [2] Alternatively you can use pull requests, which do the merge on the central server. 
+Feature-branches make working independently from your team mates a breeze. But sooner or later you have to bring your work back into contact with the rest of the team, which is where you have to cope with any clashing changes. One way or the other we need to pour the contents of the feature-branch into the integration branch. There are two common ways to do this. [1] You can use pull requests, which do the merge on the central server. That's what we will be doing on TeamGroove. Or [2] You can do the merge locally on your machine and then push `develop` to the central repo, which is sometimes a useful alternative. Both of these are explained below.
+
+### Pull Requests
+
+This is the way we are working in TeamGroove. One of the extra services that GitHub layers on top of git is a web based front end for sharing a proposed merge a.k.a. a pull request. The proposed merge can be code-reviewed by other teams members, which is really helpful for improving quality and stopping errors early. Once everyone is happy with a proposed merge, the pull-request can be 'completed', which will do the merge on the central GitHub repo. Everyone then has to pull the updated integration branch `develop` into their local repos.
+
+Pull-requests are all about integrated your changes with any other changes that may have been done in parallel by other team members. So they are potential trouble spots, especially if your feature-branch hasn't incorporated the latest changes happening on the integration-branch. To avoid trouble, the best thing to do is to bring your local integration branch up to date, then merge it into your feature-branch and resolve any conflicts locally. That way, when you push your feature branch in order to make the pull-request, it is compatible with the current state of the integration branch.
+
+To make this a bit less abstract, lets see how this works with a feature-branch called `v0.1/123_new_drop_downs` and an integration branch called `main`. Lets assume we have got our feature-branch working nicely and now we want to publish it. Our first step is to make sure that it incorporates any recent changes on `main` that we have missed. Here's how you would do it on the command line.
+
+```bash
+# Refresh our local integration branch
+git checkout main
+git pull
+# Now merge on our local machine
+git checkout v0.1/123_new_drop_downs
+git merge main
+# If there were any conflicts, resolve them
+```
+
+By the way, I highly recommend using one of the excellent git GUI clients rather than the command line by the way. And I particularly recommend [SmartGit](https://www.syntevo.com/smartgit/), although for open source projects on GitHub, [GitKraken](https://www.gitkraken.com/) is free and also very good.
+
+
+
+
+### Merge Locally and Push to the Integration Branch
 
 In the case when you do the merge on your local machine, the trick is to ensure that your integration branch is up to date. If you do not, then your local copy of the integration branch may lag the central integration branch and, when you try pushing your local `develop` you get a complaint. Keeping your develop branch up to date with the central develop is not that hard. Here's a typical routine:
 
