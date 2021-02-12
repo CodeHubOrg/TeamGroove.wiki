@@ -27,9 +27,11 @@ In the case when you do the merge on your local machine, the trick is to ensure 
 
     - A team member checkouts (switches to) the integration branch `develop`
     - Then they pull from the `develop` branch to bring the local copy up to date 
-    - They fix up any merge conflicts and repeatedly pull-and-fix until all the problems are fixed
-    - Push the fixed result back to git
-    - Then they merge from the feature branch
+    - They fix up any merge conflicts 
+    - Then merge into `develop` from the feature branch
+    - They fix up any merge conflicts, again
+    - Push the result back to git
+
 
  5. They then complete the pull-request, usually by clicking a button on a web page, which will perform the merge on the central server. 
  6. Finally they switch to the `develop` branch and bring their local version up to date with a fast-forward.
