@@ -8,7 +8,16 @@ Welcome to the TeamGroove wiki!
 
 * [Imagining the Console Client](Imagining-the-Console-Client)
 
- # Handy links
+# Tech Decisions
+
+* [Python3](https://www.python.org/) as our programming language. At least version 3.6.
+* [Black](https://black.readthedocs.io/en/stable/) as our code formatter.
+* [PyCharm](https://www.jetbrains.com/pycharm/) and [Visual Studio Code](https://code.visualstudio.com/) as the preferred IDEs
+* [Spotipy](https://www.youtube.com/watch?v=7J_qcttfnJA) as the API.
+* [Django](https://www.djangoproject.com/) as the web framework.
+* [SQLite](https://sqlite.org/index.html) as our initial backend
+
+# Handy links
 
 * [Automate Spotify with Python](https://www.youtube.com/watch?v=7J_qcttfnJA)
 * [Modern Test-Driven Development in Python](https://testdriven.io/blog/modern-tdd/)
