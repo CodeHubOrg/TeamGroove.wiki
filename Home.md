@@ -16,10 +16,9 @@ Welcome to the TeamGroove wiki!
 * [Spotipy](https://www.youtube.com/watch?v=7J_qcttfnJA) as the API.
 * [Django](https://www.djangoproject.com/) as the web framework.
 * [SQLite](https://sqlite.org/index.html) as our initial backend
+* [poetry](https://python-poetry.org/) as our package and virtual environment manager
 
 # Handy links
 
 * [Automate Spotify with Python](https://www.youtube.com/watch?v=7J_qcttfnJA)
 * [Modern Test-Driven Development in Python](https://testdriven.io/blog/modern-tdd/)
-
-
