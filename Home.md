@@ -8,6 +8,11 @@ Welcome to the TeamGroove wiki!
 
 * [Imagining the Console Client](Imagining-the-Console-Client)
 
+# Design Decisions
+
+* Relational database as data store
+* Web and command-line user interfaces
+
 # Tech Decisions
 
 * [Python3](https://www.python.org/) as our programming language. At least version 3.6.
