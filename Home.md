@@ -27,4 +27,4 @@ Welcome to the TeamGroove wiki!
 
 * [Automate Spotify with Python](https://www.youtube.com/watch?v=7J_qcttfnJA)
 * [Modern Test-Driven Development in Python](https://testdriven.io/blog/modern-tdd/)
-* [YouTube: Getting Started with Django] recommended by Adam Ward
+* [YouTube: Getting Started with Django](https://youtu.be/UmljXZIypDc) recommended by Adam Ward
