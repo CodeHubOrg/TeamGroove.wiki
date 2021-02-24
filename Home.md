@@ -19,6 +19,7 @@ Welcome to the TeamGroove wiki!
 * [Black](https://black.readthedocs.io/en/stable/) as our code formatter.
 * [PyCharm](https://www.jetbrains.com/pycharm/) and [Visual Studio Code](https://code.visualstudio.com/) as the preferred IDEs
 * [Spotipy](https://www.youtube.com/watch?v=7J_qcttfnJA) as the API.
+  * [Scopes in Spotify](https://developer.spotify.com/documentation/general/guides/scopes/)
 * [Django](https://www.djangoproject.com/) as the web framework.
 * [SQLite](https://sqlite.org/index.html) as our initial backend
 * [poetry](https://python-poetry.org/) as our package and virtual environment manager
