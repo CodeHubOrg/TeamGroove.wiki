@@ -12,17 +12,6 @@ Welcome to the TeamGroove wiki!
 
 * Relational database as data store
 * Web and command-line user interfaces
-
-# Tech Decisions
-
-* [Python3](https://www.python.org/) as our programming language. At least version 3.6.
-* [Black](https://black.readthedocs.io/en/stable/) as our code formatter.
-* [PyCharm](https://www.jetbrains.com/pycharm/) and [Visual Studio Code](https://code.visualstudio.com/) as the preferred IDEs
-* [Spotipy](https://www.youtube.com/watch?v=7J_qcttfnJA) as the API.
-  * [Scopes in Spotify](https://developer.spotify.com/documentation/general/guides/scopes/)
-* [Django](https://www.djangoproject.com/) as the web framework.
-* [SQLite](https://sqlite.org/index.html) as our initial backend
-* [poetry](https://python-poetry.org/) as our package and virtual environment manager
 * [The 12 Factor](https://12factor.net/) principles:
 1. **Codebase:** - One codebase tracked in revision control, many deploys
 1. **Dependencies:** - Explicitly declare and isolate dependencies
@@ -35,7 +24,18 @@ Welcome to the TeamGroove wiki!
 1. **Disposability:** - Maximize robustness with fast startup and graceful shutdown
 1. **Dev/prod parity:** - Keep development, staging, and production as similar as possible
 1. **Logs:** - Treat logs as event streams
-1. **Admin processes:** - Run admin/management tasks as one-off processes1.
+1. **Admin processes:** - Run admin/management tasks as one-off processes1
+
+# Tech Decisions
+
+* [Python3](https://www.python.org/) as our programming language. At least version 3.6.
+* [Black](https://black.readthedocs.io/en/stable/) as our code formatter.
+* [PyCharm](https://www.jetbrains.com/pycharm/) and [Visual Studio Code](https://code.visualstudio.com/) as the preferred IDEs
+* [Spotipy](https://www.youtube.com/watch?v=7J_qcttfnJA) as the API.
+  * [Scopes in Spotify](https://developer.spotify.com/documentation/general/guides/scopes/)
+* [Django](https://www.djangoproject.com/) as the web framework.
+* [SQLite](https://sqlite.org/index.html) as our initial backend
+* [poetry](https://python-poetry.org/) as our package and virtual environment manager
 
 # Handy links
 
