@@ -23,6 +23,8 @@ Welcome to the TeamGroove wiki!
 * [Django](https://www.djangoproject.com/) as the web framework.
 * [SQLite](https://sqlite.org/index.html) as our initial backend
 * [poetry](https://python-poetry.org/) as our package and virtual environment manager
+* [The 12 Factor](https://12factor.net/) principles:
+* 1. [Store config in environment](https://12factor.net/config) - we're using the [python-dotenv module](https://github.com/theskumar/python-dotenv)
 
 # Handy links
 
