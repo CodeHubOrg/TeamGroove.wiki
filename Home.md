@@ -24,7 +24,18 @@ Welcome to the TeamGroove wiki!
 * [SQLite](https://sqlite.org/index.html) as our initial backend
 * [poetry](https://python-poetry.org/) as our package and virtual environment manager
 * [The 12 Factor](https://12factor.net/) principles:
-* 1. [Store config in environment](https://12factor.net/config) - we're using the [python-dotenv module](https://github.com/theskumar/python-dotenv)
+1. **Codebase:** - One codebase tracked in revision control, many deploys
+1. **Dependencies:** - Explicitly declare and isolate dependencies
+1. **[Config](https://12factor.net/config):** Store config in the environment - we're using the [python-dotenv module](https://github.com/theskumar/python-dotenv)
+1. **Backing services:** - Treat backing services as attached resources
+1. **Build, release, run:** - Strictly separate build and run stages
+1. **Processes:** - Execute the app as one or more stateless processes
+1. **Port binding:** - Export services via port binding
+1. **Concurrency:** - Scale out via the process model
+1. **Disposability:** - Maximize robustness with fast startup and graceful shutdown
+1. **Dev/prod parity:** - Keep development, staging, and production as similar as possible
+1. **Logs:** - Treat logs as event streams
+1. **Admin processes:** - Run admin/management tasks as one-off processes1.
 
 # Handy links
 
