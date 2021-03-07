@@ -36,9 +36,10 @@ Welcome to the TeamGroove wiki!
 * [Django](https://www.djangoproject.com/) as the web framework.
 * [SQLite](https://sqlite.org/index.html) as our initial backend
 * [poetry](https://python-poetry.org/) as our package and virtual environment manager
+* [Bootstrap4](https://getbootstrap.com/docs/4.0/getting-started/introduction/) as our front-end Web framework
 
 # Handy links
 
 * [Automate Spotify with Python](https://www.youtube.com/watch?v=7J_qcttfnJA)
 * [Modern Test-Driven Development in Python](https://testdriven.io/blog/modern-tdd/)
-* [YouTube: Getting Started with Django](https://youtu.be/UmljXZIypDc) recommended by Adam Ward
+* [YouTube: Getting Started with Django](https://youtu.be/UmljXZIypDc) recommended by Adam Ward and uses Bootstrap too.
