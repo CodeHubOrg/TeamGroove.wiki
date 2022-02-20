@@ -1,7 +1,7 @@
 TeamLocker is an invitation-based, data-hosting service for sharing your structured data with friends. In this imaginary dialogue with a command-line client, we indirectly explain how it works and what it can do. It's a nice easy way to understand what is happening. But, to be clear, TeamGroove would use a Python library rather than a command-line client.
 
 ```
-**% teamlocker **
+% teamlocker
 Thanks for installing TeamLocker, the online structured data hosting service. Create new lockers
 with the --new-locker option, upload files with the --upload-file option, and invite friends to
 share lockers with the --invite option. If you want a summary of commands please use the --help
@@ -59,7 +59,7 @@ Sending email to funkhound@mail.com ... sent. This invitation code is valid for 
 % 
 ```
 
-When funkhound picks up the invitation, they can accept it and get access to the locker:
+When _Funkhound_ picks up the invitation, they can accept it and get access to the locker:
 ```
 % teamlocker --review-invitation 
 Please enter the invitation:
@@ -83,7 +83,7 @@ v) Verify the sender?
 Accepted! You have read-only access to locker "Awesome Mix Tape (Vols 1 & 2)"
 ```
 
-Funkhound can now continue working with the locker files:
+_Funkhound_ can now continue working with the locker files:
 ```
 % teamlocker --method=execute --argument='SELECT * FROM playlist' --file='Drafts/MixTape1' --locker='Awesome Mix Tape (Vols 1 & 2)'
 [
