@@ -1,5 +1,6 @@
 TeamLocker is an invitation-based, data-hosting service for sharing your structured data with friends.
 
+```
 % teamlocker 
 Thanks for installing TeamLocker, the online structured data hosting service. Create new lockers
 with the --new-locker option, upload files with the --upload-file option, and invite friends to
@@ -27,7 +28,7 @@ Sending email to funkhound@mail.com ... sent. This invitation code is valid for 
 # 636E686B62636B7574346236657436773733786977796269797577777579696777786777796720
 # 72773634363737363435373634747572796734337274373467727975333767227D
 ################################################################################
-
+```
 
 
 
