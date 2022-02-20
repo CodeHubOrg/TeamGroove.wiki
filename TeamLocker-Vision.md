@@ -1,4 +1,4 @@
-TeamLocker is an invitation-based, data-hosting service for sharing your structured data with friends.
+TeamLocker is an invitation-based, data-hosting service for sharing your structured data with friends. In this imaginary dialogue with a command-line client, we indirectly explain how it works and what it can do. It's a nice easy way to understand what is happening. But, to be clear, TeamGroove would use a Python library rather than a command-line client.
 
 ```
 % teamlocker 
