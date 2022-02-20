@@ -10,16 +10,16 @@ option.
 P.S. Your locker keys are stored in the folder ~/.config/teamlocker. Your data is only as secure 
 as your keys, so never share them; they won't work on other machines anyway!
 
-% teamlocker --new-locker 'Awesome Mix Tape (Vol 1)'
-Locker "Awesome Mix Tape (Vol 1)" created. Nice!
+% teamlocker --new-locker '"Awesome Mix Tape (Vols 1 & 2)'
+Locker ""Awesome Mix Tape (Vols 1 & 2)" created. Nice!
 
-% teamlocker --mkdir 'Drafts' --locker 'Awesome Mix Tape (Vol 1)'
-Folder 'Drafts' created in locker "Awesome Mix Tape (Vol 1)". Lookin' good!
+% teamlocker --mkdir 'Drafts' --locker '"Awesome Mix Tape (Vols 1 & 2)'
+Folder 'Drafts' created in locker ""Awesome Mix Tape (Vols 1 & 2)". Lookin' good!
 
-% teamlocker --upload mixtape.sqlite3 --to Drafts/MixTape1 --locker 'Awesome Mix Tape (Vol 1)'
-New SQLITE3 file 'MixTape1' added to folder 'Drafts' in locker "Awesome Mix Tape (Vol 1)". Good job!
+% teamlocker --upload mixtape.sqlite3 --to Drafts/MixTape1 --locker '"Awesome Mix Tape (Vols 1 & 2)'
+New SQLITE3 file 'MixTape1' added to folder 'Drafts' in locker ""Awesome Mix Tape (Vols 1 & 2)". Good job!
 
-% teamlocker --invite funkhound@mail.com --valid-hours 48 --locker 'Awesome Mix Tape (Vol 1)' --verbose
+% teamlocker --invite funkhound@mail.com --valid-hours 48 --locker '"Awesome Mix Tape (Vols 1 & 2)' --verbose
 Sending email to funkhound@mail.com ... sent. This invitation code is valid for 48 hours:
 ################################################################################
 # TeamLocker invitation 
@@ -29,7 +29,7 @@ Sending email to funkhound@mail.com ... sent. This invitation code is valid for 
 # 72773634363737363435373634747572796734337274373467727975333767227D
 ################################################################################
 
-% teamlocker --method=execute --argument='SELECT * FROM playlist' --file='Drafts/MixTape1' --locker='Awesome Mix Tape (Vol 1)'
+% teamlocker --method=execute --argument='SELECT * FROM playlist' --file='Drafts/MixTape1' --locker='"Awesome Mix Tape (Vols 1 & 2)'
 [
     { "title": "Come and get your love", "at": "00:00" },
     { "title": "I want you back", "at": "03:31" },
@@ -48,3 +48,64 @@ Sending email to funkhound@mail.com ... sent. This invitation code is valid for 
     { "title": "Mr. Blue Sky", "at": "49:38" }
 ]
 ```
+
+And we can upload from stdin:
+
+```
+% teamlocker --upload=- --type=json --to=Drafts/MixTape2 --locker='"Awesome Mix Tape (Vols 1 & 2)' << EOF
+[
+    { "title": "Ain't No Mountain High Enough", "by": "Marvin Gaye and Tammi Terrell" },
+    { "title": "I Want You Back", "by": "The Jackson 5" },
+    { "title": "Mr. Blue Sky", "by": "Electric Light Orchestra" },
+    { "title": "Fox on the Run", "by": "Sweet" },
+    { "title": "Lake Shore Drive", "by": "Aliotta Haynes Jeremiah" },
+    { "title": "The Chain", "by": "Fleetwood Mac" },
+    { "title": "Bring It On Home to Me", "by": "Sam Cooke" },
+    { "title": "Southern Nights", "by": "Glen Campbell" },
+    { "title": "My Sweet Lord", "by": "George Harrison" },
+    { "title": "Brandy (You're a Fine Girl)", "by": "Looking Glass" },
+    { "title": "Come a Little Bit Closer", "by": "Jay and the Americans" },
+    { "title": "Wham Bam Shang-A-Lang", "by": "Silver" },
+    { "title": "Surrender", "by": "Cheap Trick" },
+    { "title": "Father and Son", "by": "Cat Stevens" },
+    { "title": "Flash Light", "by": "Parliament" },
+    { "title": "Guardians' Inferno", "by": "The Sneepers featuring David Hasselhoff" }
+]
+EOF
+% 
+```
+
+And we can list the contents of folders:
+```
+teamlocker --list --path=Drafts --locker='"Awesome Mix Tape (Vols 1 & 2)'
+[
+    { "name": "MixTape1", "type": "sqlite3" },
+    { "name": "MixTape2", "type": "json" } 
+]
+```
+
+And use smart queries/updates:
+```
+% teamlocker --method=jq --command='.[].by' --locker='"Awesome Mix Tape (Vols 1 & 2)'
+[
+  "Marvin Gaye and Tammi Terrell",
+  "The Jackson 5",
+  "Electric Light Orchestra",
+  "Sweet",
+  "Aliotta Haynes Jeremiah",
+  "Fleetwood Mac",
+  "Sam Cooke",
+  "Glen Campbell",
+  "George Harrison",
+  "Looking Glass",
+  "Jay and the Americans",
+  "Silver",
+  "Cheap Trick",
+  "Cat Stevens",
+  "Parliament",
+  "The Sneepers featuring David Hasselhoff"
+]
+% 
+```
+
+
