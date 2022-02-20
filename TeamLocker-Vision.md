@@ -10,43 +10,14 @@ option.
 P.S. Your locker keys are stored in the folder ~/.config/teamlocker. Your data is only as secure 
 as your keys, so never share them; they won't work on other machines anyway!
 
-% teamlocker --new-locker '"Awesome Mix Tape (Vols 1 & 2)'
+% teamlocker --new-locker 'Awesome Mix Tape (Vols 1 & 2)'
 Locker ""Awesome Mix Tape (Vols 1 & 2)" created. Nice!
 
-% teamlocker --mkdir 'Drafts' --locker '"Awesome Mix Tape (Vols 1 & 2)'
-Folder 'Drafts' created in locker ""Awesome Mix Tape (Vols 1 & 2)". Lookin' good!
+% teamlocker --mkdir 'Drafts' --locker 'Awesome Mix Tape (Vols 1 & 2)'
+Folder 'Drafts' created in locker "Awesome Mix Tape (Vols 1 & 2)". Lookin' good!
 
-% teamlocker --upload mixtape.sqlite3 --to Drafts/MixTape1 --locker '"Awesome Mix Tape (Vols 1 & 2)'
-New SQLITE3 file 'MixTape1' added to folder 'Drafts' in locker ""Awesome Mix Tape (Vols 1 & 2)". Good job!
-
-% teamlocker --invite funkhound@mail.com --valid-hours 48 --locker '"Awesome Mix Tape (Vols 1 & 2)' --verbose
-Sending email to funkhound@mail.com ... sent. This invitation code is valid for 48 hours:
-################################################################################
-# TeamLocker invitation 
-# 7B2274797065223A225465616D4C6F636B6572496E7669746174696F6E222C202256616C696455
-# 6E74696C223A22323032322D30332D30313A31333A32343A3433222C22436F6465223A226B7375
-# 636E686B62636B7574346236657436773733786977796269797577777579696777786777796720
-# 72773634363737363435373634747572796734337274373467727975333767227D
-################################################################################
-
-% teamlocker --method=execute --argument='SELECT * FROM playlist' --file='Drafts/MixTape1' --locker='"Awesome Mix Tape (Vols 1 & 2)'
-[
-    { "title": "Come and get your love", "at": "00:00" },
-    { "title": "I want you back", "at": "03:31" },
-    { "title": "Spirit in the sky", "at": "06:29" },
-    { "title": "Hooked on a feeling", "at": "10:31" },
-    { "title": "Escape (The Pina Colada Song)", "at": "13:25" },
-    { "title": "O-o-h Child", "at": "17:37" },
-    { "title": "Ain't No Mountain High Enough", "at": "20:51" },
-    { "title": "I'm Not In Love", "at": "23:18" },
-    { "title": "Fooled Around And Fell In Love", "at": "29:17" },
-    { "title": "Go All the Way", "at": "32:17" },
-    { "title": "Moonage Daydream", "at": "35:19" },
-    { "title": "Cherry bomb", "at": "40:19" },
-    { "title": "Wham Bam Shang-A-Lang", "at": "42:39" },
-    { "title": "Fox on the run", "at": "46:13" },
-    { "title": "Mr. Blue Sky", "at": "49:38" }
-]
+% teamlocker --upload mixtape.sqlite3 --to Drafts/MixTape1 --locker 'Awesome Mix Tape (Vols 1 & 2)'
+New SQLITE3 file 'MixTape1' added to folder 'Drafts' in locker "Awesome Mix Tape (Vols 1 & 2)". Good job!
 ```
 
 And we can upload from stdin:
@@ -75,7 +46,66 @@ EOF
 % 
 ```
 
-And we can list the contents of folders:
+```
+% teamlocker --invite funkhound@mail.com --valid-hours 48 --role=read-only --locker '"Awesome Mix Tape (Vols 1 & 2)' --verbose
+Sending email to funkhound@mail.com ... sent. This invitation code is valid for 48 hours:
+################################################################################
+# TeamLocker invitation 
+# 7B2274797065223A225465616D4C6F636B6572496E7669746174696F6E222C202256616C696455
+# 6E74696C223A22323032322D30332D30313A31333A32343A3433222C22436F6465223A226B7375
+# 636E686B62636B7574346236657436773733786977796269797577777579696777786777796720
+# 72773634363737363435373634747572796734337274373467727975333767227D
+################################################################################
+% 
+```
+
+When funkhound picks up the invitation, they can accept it and get access to the locker:
+```
+% teamlocker --review-invitation 
+Please enter the invitation:
+################################################################################
+# TeamLocker invitation 
+# 7B2274797065223A225465616D4C6F636B6572496E7669746174696F6E222C202256616C696455
+# 6E74696C223A22323032322D30332D30313A31333A32343A3433222C22436F6465223A226B7375
+# 636E686B62636B7574346236657436773733786977796269797577777579696777786777796720
+# 72773634363737363435373634747572796734337274373467727975333767227D
+################################################################################
+
+This is a read-only invitation to locker "Awesome Mix Tape (Vols 1 & 2)", 
+generated today and valid for another 44 hours. 
+"Awesome Mix Tape (Vols 1 & 2)"
+Would you like to 
+a) Accept the invitation?
+r) Request a different role?
+v) Verify the sender?
+? a
+
+Accepted! You have read-only access to locker "Awesome Mix Tape (Vols 1 & 2)"
+```
+
+Funkhound can now continue working with the locker files:
+```
+% teamlocker --method=execute --argument='SELECT * FROM playlist' --file='Drafts/MixTape1' --locker='"Awesome Mix Tape (Vols 1 & 2)'
+[
+    { "title": "Come and get your love", "at": "00:00" },
+    { "title": "I want you back", "at": "03:31" },
+    { "title": "Spirit in the sky", "at": "06:29" },
+    { "title": "Hooked on a feeling", "at": "10:31" },
+    { "title": "Escape (The Pina Colada Song)", "at": "13:25" },
+    { "title": "O-o-h Child", "at": "17:37" },
+    { "title": "Ain't No Mountain High Enough", "at": "20:51" },
+    { "title": "I'm Not In Love", "at": "23:18" },
+    { "title": "Fooled Around And Fell In Love", "at": "29:17" },
+    { "title": "Go All the Way", "at": "32:17" },
+    { "title": "Moonage Daydream", "at": "35:19" },
+    { "title": "Cherry bomb", "at": "40:19" },
+    { "title": "Wham Bam Shang-A-Lang", "at": "42:39" },
+    { "title": "Fox on the run", "at": "46:13" },
+    { "title": "Mr. Blue Sky", "at": "49:38" }
+]
+```
+
+And list the contents of folders:
 ```
 teamlocker --list --path=Drafts --locker='"Awesome Mix Tape (Vols 1 & 2)'
 [
