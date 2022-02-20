@@ -11,7 +11,7 @@ P.S. Your locker keys are stored in the folder ~/.config/teamlocker. Your data i
 as your keys, so never share them; they won't work on other machines anyway!
 
 % teamlocker --new-locker 'Awesome Mix Tape (Vols 1 & 2)'
-Locker ""Awesome Mix Tape (Vols 1 & 2)" created. Nice!
+Locker "Awesome Mix Tape (Vols 1 & 2)" created. Nice!
 
 % teamlocker --mkdir 'Drafts' --locker 'Awesome Mix Tape (Vols 1 & 2)'
 Folder 'Drafts' created in locker "Awesome Mix Tape (Vols 1 & 2)". Lookin' good!
@@ -23,7 +23,7 @@ New SQLITE3 file 'MixTape1' added to folder 'Drafts' in locker "Awesome Mix Tape
 And we can upload from stdin:
 
 ```
-% teamlocker --upload=- --type=json --to=Drafts/MixTape2 --locker='"Awesome Mix Tape (Vols 1 & 2)' << EOF
+% teamlocker --upload=- --type=json --to=Drafts/MixTape2 --locker='Awesome Mix Tape (Vols 1 & 2)' << EOF
 [
     { "title": "Ain't No Mountain High Enough", "by": "Marvin Gaye and Tammi Terrell" },
     { "title": "I Want You Back", "by": "The Jackson 5" },
@@ -47,7 +47,7 @@ EOF
 ```
 
 ```
-% teamlocker --invite funkhound@mail.com --valid-hours 48 --role=read-only --locker '"Awesome Mix Tape (Vols 1 & 2)' --verbose
+% teamlocker --invite funkhound@mail.com --valid-hours 48 --role=read-only --locker 'Awesome Mix Tape (Vols 1 & 2)' --verbose
 Sending email to funkhound@mail.com ... sent. This invitation code is valid for 48 hours:
 ################################################################################
 # TeamLocker invitation 
@@ -85,7 +85,7 @@ Accepted! You have read-only access to locker "Awesome Mix Tape (Vols 1 & 2)"
 
 Funkhound can now continue working with the locker files:
 ```
-% teamlocker --method=execute --argument='SELECT * FROM playlist' --file='Drafts/MixTape1' --locker='"Awesome Mix Tape (Vols 1 & 2)'
+% teamlocker --method=execute --argument='SELECT * FROM playlist' --file='Drafts/MixTape1' --locker='Awesome Mix Tape (Vols 1 & 2)'
 [
     { "title": "Come and get your love", "at": "00:00" },
     { "title": "I want you back", "at": "03:31" },
@@ -107,7 +107,7 @@ Funkhound can now continue working with the locker files:
 
 And list the contents of folders:
 ```
-teamlocker --list --path=Drafts --locker='"Awesome Mix Tape (Vols 1 & 2)'
+teamlocker --list --path=Drafts --locker='Awesome Mix Tape (Vols 1 & 2)'
 [
     { "name": "MixTape1", "type": "sqlite3" },
     { "name": "MixTape2", "type": "json" } 
@@ -116,7 +116,7 @@ teamlocker --list --path=Drafts --locker='"Awesome Mix Tape (Vols 1 & 2)'
 
 And use smart queries/updates:
 ```
-% teamlocker --method=jq --command='.[].by' --locker='"Awesome Mix Tape (Vols 1 & 2)'
+% teamlocker --method=jq --command='.[].by' --locker='Awesome Mix Tape (Vols 1 & 2)'
 [
   "Marvin Gaye and Tammi Terrell",
   "The Jackson 5",
