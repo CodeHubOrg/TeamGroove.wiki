@@ -1,3 +1,12 @@
+# Original Motivation
+
+While working on TeamGroove I became quietly interested with the idea of an invitation-based, rather than registration-based, RESTful hierarchical structured-file store. The central idea is that someone who 'owns' a folder in the store can invite other people to the folder or any sub-folder. These invitations would arrive by (say) email and the recipient could enter that invitation into TeamGroove Console and immediately join the team without any apparent registration.
+
+Aside: The files would be 'structured' in the sense that they would support queries/updates, not just entire downloads and uploads. A bit like PROPFIND/PROPPATCH for WebDAV only more specific to supported file types. An example would be SQLITE files and the queries/updates are SQL.
+
+
+# Scenario
+
 TeamLocker is an invitation-based, data-hosting service for sharing your structured data with friends. In this imaginary dialogue with a command-line client, we indirectly explain how it works and what it can do. It's a nice easy way to understand what is happening. But, to be clear, TeamGroove would use a Python library rather than a command-line client.
 
 ```
