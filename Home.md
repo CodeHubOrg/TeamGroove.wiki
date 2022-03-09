@@ -5,7 +5,7 @@ Welcome to the TeamGroove wiki!
 * [Anna's original vision](https://docs.google.com/document/d/1zQP2r0qbbrsY_xyxUla5yw2GloSZ7lhKQjWbwl0h3u0/edit#)
 * [Our Slack channel #python_workshop on CodeHub](https://codehubbs.slack.com/archives/CKS8KR24X)
 * [Imagining the Console Client](Imagining-the-Console-Client)
-* [Our Scrum Board on Zenhub](https://app.zenhub.com/workspaces/teamgroove-workspace-6022fccc14285f00118e8928/board)
+* OBSOLETE: [Our Scrum Board on Zenhub](https://app.zenhub.com/workspaces/teamgroove-workspace-6022fccc14285f00118e8928/board)
 * OBSOLETE: [Our project board on Miro](https://miro.com/app/board/o9J_lWgJ4b8=/)
 
 # Design Decisions
