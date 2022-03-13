@@ -4,6 +4,13 @@ While working on TeamGroove I became quietly interested with the idea of an invi
 
 Aside: The files would be 'structured' in the sense that they would support queries/updates, not just entire downloads and uploads. A bit like PROPFIND/PROPPATCH for WebDAV only with operations that were specific to particular file types. An example would be SQLITE3 files and the queries/updates are SQL.
 
+# Products
+
+TeamLocker is a project with three distinct products/outputs all available on PyPI via `pip3 install teamlocker`.
+
+1. A standalone server `teamlockerd`, probably in PEX format.
+1. A standalone command-line client `teamlocker`, also probably in PEX format.
+1. A client library `teamlocker` that can be imported into projects that want to use the teamlocker backend.
 
 # Scenario
 
