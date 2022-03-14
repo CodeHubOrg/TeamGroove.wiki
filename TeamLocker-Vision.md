@@ -6,7 +6,7 @@ Aside: The files would be 'structured' in the sense that they would support quer
 
 # Products
 
-TeamLocker is a project with three distinct products/outputs all available on PyPI via `pip3 install teamlocker`.
+TeamLocker is a project which will (eventually) have three distinct products/outputs all available on PyPI via `pip3 install teamlocker`.
 
 1. A standalone server `teamlockerd`, probably in PEX format.
 1. A standalone command-line client `teamlocker`, also probably in PEX format.
